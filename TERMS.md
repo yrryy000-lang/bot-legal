@@ -9,4 +9,4 @@ By inviting or using the **Wish** Discord bot ("the Bot"), you agree to the foll
 3. **Availability:** The Bot is provided "as is" without warranties of any kind. Features may be modified, paused, or discontinued at any time without prior notice.
 4. **Termination:** We reserve the right to restrict or block any user or server from using the Bot if these terms are violated.
 5. **Changes to Terms:** These terms may be updated at any time. Continued use of the Bot after changes means you accept the updated terms.
-6. **Contact:** For questions regarding these terms, contact `_9bs.` via [Your Contact Email or Support Server].
+6. **Contact:** For questions regarding these terms, contact `_9bs.` via yrryy000@gmail.com.
