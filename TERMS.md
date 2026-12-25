@@ -1,8 +1,8 @@
-# Terms of Service for AFX7
+# Terms of Service for Wish
 
 **Last Updated:** December 25, 2026
 
-By inviting or using the **AFX7** Discord bot ("the Bot"), you agree to the following Terms of Service:
+By inviting or using the **Wish** Discord bot ("the Bot"), you agree to the following Terms of Service:
 
 1. **Discord Compliance:** You must follow Discord's [Terms of Service](https://discord.com/terms) and [Community Guidelines](https://discord.com/guidelines) while using the Bot.
 2. **Acceptable Use:** You may not abuse, exploit, spam, or attempt to disrupt the Bot or its services.
